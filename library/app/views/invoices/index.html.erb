@@ -3,7 +3,7 @@
 <ul>
   <% @invoices.each do |invoice| %>
     <li>
-      <%= link_to "Invoice for Reservation #{invoice.reservation_id}", invoice_path(invoice) %>
+      <%= link_to "Invoice for Reservation #{invoice.reservation.code}", invoice_path(invoice) %>
     </li>
   <% end %>
 </ul>

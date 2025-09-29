@@ -3,7 +3,7 @@
 <ul>
   <% @service_usages.each do |usage| %>
     <li>
-      <%= link_to "Reservation #{usage.reservation_id} - Service #{usage.service_id}", service_usage_path(usage) %>
+      <%= link_to "Reservation #{usage.reservation.code} - Service #{usage.service.name}", service_usage_path(usage) %>
     </li>
   <% end %>
 </ul>

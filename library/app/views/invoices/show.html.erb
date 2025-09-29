@@ -1,6 +1,6 @@
 <h1>Invoice</h1>
 
-<p>Reservation: <%= @invoice.reservation_id %></p>
+<p>Reservation: <%= @invoice.reservation.code %></p>
 <p>Nights Subtotal: $<%= @invoice.nights_subtotal %></p>
 <p>Services Subtotal: $<%= @invoice.services_subtotal %></p>
 <p>Tax: $<%= @invoice.tax %></p>
